@@ -4,4 +4,4 @@ dbt_packages/
 logs/
 .env
 AGENTS.md
-profiles.ymlperfis.yml
+profiles.yml
