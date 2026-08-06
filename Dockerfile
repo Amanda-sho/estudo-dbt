@@ -10,4 +10,4 @@ COPY . /usr/app
 
 ENV DBT_PROFILES_DIR=/usr/app
 
-CMD ["dbt", "run"]
+#CMD ["dbt", "run"]

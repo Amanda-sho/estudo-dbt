@@ -1,0 +1,12 @@
+housi_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: postgres
+      password: SUA_SENHA_AQUI
+      dbname: housi_treino
+      schema: public
+      threads: 1
